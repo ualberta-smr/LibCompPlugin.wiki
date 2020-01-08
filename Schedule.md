@@ -1,4 +1,7 @@
 ## **These are the tasks from the milestones page**
+
+### NOTE: I based the order of tasks on what I felt was more important to get a publication. 
+
 * task 0: update paper with Sarah's feedback, make a plan for finishing LibComp, start looking into GUI designs (_approximately 1 week_) 
 * task 1: work on GUI (_approximately 2 weeks_) 
 * task 2: conduct a reasonably sized user study (_approximately 2 weeks but overlaps with other tasks_) 
@@ -9,6 +12,7 @@
 * task 7: implement plugin for maven or gradle (_TBD_) 
 
 ## **This is the tentative timeline**
+
 * `Jan 6 - Jan 10`: task 0, start looking at plugin GUI ideas for task 1
 * `Jan 11 - Jan 23`: task 1, work on and finalize fixing the GUI of the plugin, update paper images 
 * `Jan 24 - Jan 30`: task 2, plan the user study, decide who participants will be, contact them and set up times
