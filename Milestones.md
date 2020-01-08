@@ -2,21 +2,21 @@
 
 Estimated time schedule can be found [here](https://github.com/ualberta-smr/LibCompPlugin/wiki/Schedule)
 
-* task 1: Go over paper and fix with Sarah's feedback :heavy_check_mark:  
-* task 2: work on GUI :hourglass: 
-* task 3: conduct a reasonably sized user study
-* task 4: sync with database server, should pull data monthly
-* task 5: update paper
-* task 6: release an installable plugin (criteria?)
-* task 7: implement user evaluation feedback
-* task 8: implement plugin for maven or gradle 
+* task 0: Go over paper and fix with Sarah's feedback :heavy_check_mark:  
+* task 1: work on GUI :hourglass: 
+* task 2: conduct a reasonably sized user study
+* task 3: sync with database server, should pull data monthly
+* task 4: update paper
+* task 5: release an installable plugin (criteria?)
+* task 6: implement user evaluation feedback
+* task 7: implement plugin for maven or gradle 
 
 # Progress
 
-## task 1
+## task 0
 * Done
 
-## task 2
+## task 1
 * Make more aesthetic 
 * look at existing plugins to suggest alternate designs 
 * include other metrics 
