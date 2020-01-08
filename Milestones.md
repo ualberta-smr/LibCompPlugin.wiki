@@ -1,6 +1,6 @@
 # Planned tasks for LibComp 
 
-Estimated time schedule can be found [here]()
+Estimated time schedule can be found [here](https://github.com/ualberta-smr/LibCompPlugin/wiki/Schedule)
 
 * task 1: Go over paper and fix with Sarah's feedback :heavy_check_mark:  
 * task 2: work on GUI :hourglass: 
