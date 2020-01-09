@@ -25,7 +25,7 @@
 
 _**Now we have a good publishable paper?**_ 
 
-* `March 7 and onwards`: task 7 and task 8 
+* `March 7 and onwards`: task 7 and task 8 and any other small tasks that may pop up.
 
 _**When are the deadlines for the conferences which have tool tracts again?**_
 
