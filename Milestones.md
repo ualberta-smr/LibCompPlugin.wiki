@@ -26,6 +26,15 @@ Estimated time schedule can be found [here](https://github.com/ualberta-smr/LibC
 * I want to sit down together and sort the tasks from most to least important for our paper to be published. I will still work on all the tasks, but this way in case of a time constraint for a conference deadline, we will at least have a good product which is working and publishable. 
 * will we always keep highlighting things? or have the option to stop highlighting a domain and/or library package
 
+# What we discussed
+**1. GUI -- colors, fonts, link to site, other library than swing?? **
+**2. gradle/maven **
+3. feedback system -- 
+4. user study -- how other tools evaluated papers, specific tasks, what are we trying to evaluate? 10-20 people?
+5. sync w/ server 
+6. release installable plugin
+7. popularity optimization
+
 # Next steps
 * Get the order of prioritized tasks approved by Sarah 
 
