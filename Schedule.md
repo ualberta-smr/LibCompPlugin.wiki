@@ -21,7 +21,7 @@
 * `Feb 14 - Feb 20`: task 4 (only _**planning**_ for user study during this week)
 * `Feb 21 - Feb 28`: task 6 (reading week)
 * `Mar 2 - Mar 6`: task 4 (execute user study)
-* `Mar 2 - Mar 6`: task 5 (analyze results of user study and update paper)
+* `Mar 6 - Mar 8`: task 5 (analyze results of user study and update paper)
 
 _**Now we have a good publishable paper?**_ 
 
