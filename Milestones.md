@@ -31,4 +31,5 @@ Estimated time schedule can be found [here](https://github.com/ualberta-smr/LibC
 
 # Currently working on... 
 * `task 2: maven/gradle plugin implementation` 
+* `task 6: sync plugin with server - can use cybera`
 
