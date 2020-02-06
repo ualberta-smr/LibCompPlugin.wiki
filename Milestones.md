@@ -8,7 +8,7 @@ Estimated time schedule can be found [here](https://github.com/ualberta-smr/LibC
 * task 3: implement user evaluation feedback
 * task 4: conduct a reasonably sized user study
 * task 5: update paper
-* task 6: sync with database server
+* task 6: sync with database server :hourglass:
 * task 7: release an installable plugin (criteria?)
 * task 8: library comparison data optimization 
 
