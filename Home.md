@@ -1,7 +1,5 @@
 # Planned tasks for LibComp 
 
-Estimated time schedule can be found [here](https://github.com/ualberta-smr/LibCompPlugin/wiki/Schedule)
-
 * task 0: Go over paper and fix with Sarah's feedback :heavy_check_mark:  
 * task 1: work on GUI :heavy_check_mark:   
 * task 2: implement plugin for maven/gradle ❌ 
