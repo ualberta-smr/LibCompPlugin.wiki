@@ -1,29 +1,19 @@
 # Planned tasks for LibComp 
 
-* task 0: Go over paper and fix with Sarah's feedback :heavy_check_mark:  
-* task 1: work on GUI :heavy_check_mark:   
-* task 2: implement plugin for maven/gradle ❌ 
-* task 3: implement user evaluation feedback :hourglass:
-* task 4: conduct a reasonably sized user study ❌ 
-* task 5: update paper
-* task 6: sync with database server :hourglass:
-* task 7: release an installable plugin (criteria?)
-* task 8: library comparison data optimization 
+### Tasks 1-6 are most critical for finishing by June (before paper submitted):
+1. work on GUI :heavy_check_mark:   
+2. implement user evaluation feedback (collecting user info) :heavy_check_mark:  
+3. set up a feedback collection system (sending data from local to server) :heavy_check_mark:  
+4. release as an installable plugin :hourglass:  
+5. put DB on SMR server (currently on google cloud console) 
+6. run scripts / ensure we have latest data on server
+
+### Tasks 7-9 are still important and it would be best to finish them soon, but they aren't necessarily critical for publishing so I separated them:
+7. implement LibComp for maven/gradle ❌ (this was postponed b/c was unable to find a way to implement plugin on build file)
+8. conduct a reasonably sized user study ❌ (this was postponed due to pandemic, unknown whether this will be happening) 
+9. optimization for popularity script to make running scripts faster
 
 # Legend
-
 * Done: :heavy_check_mark:  
 * In progress: :hourglass:
 * Postponed: ❌ 
-
-# Progress
-* task 0 - reviewed paper 
-* task 1 - worked on UI   
-* task 2 - could not edit build file, looking for a solution 
-* task 3 - working on user profile + uploading feedback 
-* task 4 - user evaluation postponed until further notice due to pandemic 
-* task 5 - 
-* task 6 - currently reads data from DB on google cloud console, will soon convert to DB on smr server
-* task 7 - 
-* task 8 - 
-
