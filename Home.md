@@ -1,6 +1,6 @@
 # Planned tasks for LibComp 
 
-### Tasks 1-6 are most critical for finishing by June (before paper submitted):
+### Tasks 1-7 are most critical for finishing by June (before paper submitted):
 1. work on GUI :heavy_check_mark:   
 
 2. implement user evaluation feedback (collecting user info) :heavy_check_mark:  
@@ -10,11 +10,11 @@
 6. Work on the graphs (add table to smr db, I have a python script that converts the .pkl files to .png files and I have a java script that moves the .png file to a database w/ its binary code. All of that right now is done but not synced up together and organized, so I need to fix that up.) :hourglass:
 7. run scripts / ensure we have latest data on server 
 
-### Tasks 7-9 are still important and it would be best to finish them soon, but they aren't necessarily critical for publishing so I separated them:
-7. implement LibComp for maven/gradle ❌ (this was postponed b/c was unable to find a way to implement plugin on build file)
+### Tasks 8-10 are still important and it would be best to finish them soon, but they aren't necessarily critical for publishing so I separated them:
+8. implement LibComp for maven/gradle ❌ (this was postponed b/c was unable to find a way to implement plugin on build file)
 
-8. conduct a reasonably sized user study ❌ (this was postponed due to pandemic, unknown whether this will be happening) 
-9. optimization for popularity script to make running scripts faster
+9. conduct a reasonably sized user study ❌ (this was postponed due to pandemic, unknown whether this will be happening) 
+10. optimization for popularity script to make running scripts faster
 
 # Legend
 * Done: :heavy_check_mark:  
