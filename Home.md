@@ -48,7 +48,7 @@ To help us understand the types of users and projects LibComp is most relevant t
 
 To publish a new version of LibComp, follow these steps
 
-1. Ensure the plugin runs with no errors before attempting to publish
+1. Ensure the plugin runs with no errors before attempting to publish, also ensure that the IntelliJ version number is correct in the `build.gradle` file 
 
 2. Increment the version number of the plugin in the `build.gradle` and `plugin.xml` files _(For example, version 1.07 becomes 1.08)_
 
