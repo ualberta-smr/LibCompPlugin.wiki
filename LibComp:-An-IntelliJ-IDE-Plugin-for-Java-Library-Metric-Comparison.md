@@ -1,5 +1,3 @@
-# LibComp: An IntelliJ IDE Plugin for Java Library Metric Comparison
-
 ## Installing LibComp:
 
 1. Download the file `Library_Comparison-1.0.10.zip`, copy the path to the location where you saved this file onto your clipboard 
