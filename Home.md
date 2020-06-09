@@ -2,7 +2,7 @@
 
 ## Installing LibComp:
 
-1. Download the file `Library_Comparison-1.0.9.zip`, copy the path to the location where you saved this file onto your clipboard 
+1. Download the file `Library_Comparison-1.0.10.zip`, copy the path to the location where you saved this file onto your clipboard 
 
 2. Open your IntelliJ IDE and click `File > settings` (make sure your IDE version is updated to 2020)
 
@@ -22,7 +22,7 @@
 
 * To replace a library package, select the relevant column and click `replace`. Otherwise, click `cancel`. Note that you cannot replace a library with itself. 
 
-## Sending us feedback:
+## Sending Us Feedback:
 
 To help us understand the types of users and projects LibComp is most relevant to, we have set up a feedback collection system. To be a part of this, follow these steps:
 
@@ -55,3 +55,7 @@ To publish a new version of LibComp, follow these steps
 3. Click `Run` then `publishPlugin` 
 
 4. A new version of the plugin will be generated as a .zip file. This .zip file will be located in `LibCompPlugin\PluginCode\build\distributions` relative to the root of this repository.
+
+## Contributors
+- Rehab El-hajj  (relhajj at ualberta dot ca)
+- Sarah Nadi (snadi at ualberta dot ca)
